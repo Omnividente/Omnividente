@@ -13,6 +13,12 @@ I build tools for administering systems, controlling network access, and simplif
 
 ## Selected projects
 
+### [Sub2API на русском · Russian localization](https://github.com/Omnividente/sub2api)
+
+Community Russian localization of Sub2API: 9,043 message keys, consistent terminology, Russian plural/date/number formatting, accessible labels, and mobile layout improvements. Built on alt3rmann's original Russian locale, with further work by me.
+
+**Русская версия:** интерфейс, терминология и форматирование; сборка из исходников на базе Sub2API 0.2.21. [Установка](https://github.com/Omnividente/sub2api/blob/russian/README_RU.md) · [Review PR](https://github.com/alt3rmann/sub2api/pull/1) · [Authors](https://github.com/Omnividente/sub2api/blob/russian/AUTHORS.md)
+
 ### [OMP Desktop](https://github.com/Omnividente/omp-desktop)
 
 A desktop workspace for [Oh My Pi](https://github.com/can1357/oh-my-pi), bringing projects, session history, and native PTY terminals together on Windows and Linux.
