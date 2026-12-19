@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="20" role="img" aria-label="OPNsense">
+  <title>OPNsense</title>
+  <linearGradient id="shade" x2="0" y2="100%">
+    <stop stop-color="#bbb" stop-opacity=".1"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <rect width="84" height="20" rx="3" fill="#b8400a"/>
+  <rect width="84" height="20" rx="3" fill="url(#shade)"/>
+  <!-- OPNsense logo from Simple Icons (https://simpleicons.org/) -->
+  <path fill="#fff" transform="translate(5 3) scale(.583333)" d="M5.25 0v5.25h13.5v13.5H24V7.5L16.5 0Zm13.5 18.75H5.25V5.25H0V16.5L7.5 24h11.25Z"/>
+  <g font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" text-anchor="middle" aria-hidden="true">
+    <text x="51" y="15" fill="#010101" opacity=".3" textLength="56" lengthAdjust="spacingAndGlyphs">OPNsense</text>
+    <text x="51" y="14" fill="#fff" textLength="56" lengthAdjust="spacingAndGlyphs">OPNsense</text>
+  </g>
+</svg>
